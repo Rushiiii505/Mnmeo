@@ -95,7 +95,7 @@ Make sure you have Node.js (v18+) and npm installed.
    npm run dev
    ```
 
-4. Open your browser and navigate to `http://localhost:5173/`.
+4. Open your browser and navigate to `http://localhost:5173/`( or any port that is shown).
 
 ---
 
